@@ -1,0 +1,23 @@
+They communicate by 2 methods:
+a.Circuit switching where a dedicated communication path s established btwn 2 stations
+
+  
+b.Packet switching
+  links can be shared
+  data are transmitted in short packets 
+  every packets has a header 
+  packets are transmitted independently
+  is based on stored and forward method
+
+ packet switchng has 2 approach :
+   a.virtual circuit approach=route is established before a packet transmission start
+  -packets follow same path 
+  -eeach circuits will be given virtual number and ut will be known to all intermediate nodes when connection is established 
+  -on the header only virtual number will be kept
+  b.Datagrams
+  -no route is established before hand so delay
+  -each packets is transmitted independently
+  -very flexible
+  -also packets may be delivered out of order
+
+  
